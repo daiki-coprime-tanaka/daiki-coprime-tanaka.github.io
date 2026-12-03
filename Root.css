@@ -1,0 +1,15 @@
+html {
+    font-size: 62.5%;
+    font-weight: 350;
+    font-family: Meiryo;
+    color: var(--text);
+}
+
+body {
+    font-size: 1.6rem;
+    background-color: #EEE;
+}
+
+a {
+    font-size: 3.2rem;
+}
