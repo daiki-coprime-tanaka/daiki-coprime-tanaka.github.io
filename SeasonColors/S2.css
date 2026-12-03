@@ -1,0 +1,102 @@
+:root {
+    --main: #165;
+    --background-color: #EEE;
+    --accent: #501;
+    --text: #000;
+
+    --col-1: #FFF;
+    --col-2: #FFF;
+    --col-3: #FFF;
+    --col-4: #FFF;
+    --col-5: #FFF;
+    --col-6: #FFF;
+    --col-7: #FFF;
+    --col-8: #FFF;
+    --col-9: #FFF;
+    --col-10: #FFF;
+    --col-11: #FFF;
+    --col-12: #FFF;
+}
+
+html {
+    font-size: 62.5%;
+    font-weight: 350;
+    font-family: Meiryo;
+    color: var(--text);
+}
+
+.code {
+    font-family: Consolas, monospace;
+}
+
+body {
+    font-size: 1.6rem;
+    background-color: var(--background-color);
+}
+
+h1 {
+    color: var(--accent);
+    text-decoration:underline;
+}
+
+table, th, td{
+    border: 1px solid#CCC;
+    border-collapse: collapse;
+}
+
+th {
+    background: #2f3542;
+    color: white;
+    position: sticky;
+    top: 0;
+}
+
+th, td {
+    padding: 1.5rem; /* セル内の余白 */
+}
+
+.chip {
+    width: 5rem;
+    height: 5rem;
+    border-radius: 4px;
+    border: 1px solid #666;
+    margin: auto;
+}
+
+.Schip {
+    width: 3.5rem;
+    height: 3.5rem;
+    border-radius: 4px;
+    border: 1px solid #666;
+    margin: auto;
+}
+
+.ename {
+    color: #666;
+    font-size: 0.8em;
+}
+
+table {
+    width: 100%;
+    max-width: 1000px;
+    font-size: 2rem;
+    margin: 0 auto;
+}
+
+tbody tr:nth-child(even) {
+    background: #f8f8f8;
+}
+
+.color-code {
+    font-family: Consolas, monospace;
+    border: none;
+    background: transparent;
+    cursor: pointer;
+    padding: 0.2rem 0.5rem;
+    font-size: 2.5rem;
+}
+
+.color-code:hover {
+    background: #eee;
+    border-radius: 4px;
+}
